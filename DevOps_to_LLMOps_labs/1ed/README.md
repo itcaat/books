@@ -1,0 +1,42 @@
+# Из DevOps в LLMOps — практические материалы
+
+Начните с `final-project/README.md`. Примеры извлечены из книги и расположены по номерам глав. Отдельные скрипты требуют установки инструментов и подготовки тестовой среды; не запускайте все файлы автоматически. Bash-фрагменты с командами сервера и второго терминала выполняйте по шагам из книги. `VERSION`, `YOUR_INSTALLED_MODEL`, условные registry и имена моделей необходимо заменить. SQL выполняйте только в отдельной учебной БД. Автономные Python-фрагменты проверены, тестовый HTTP endpoint и девять тестов проекта также прошли проверку. CUDA, Docker, Kubernetes, pgvector, реальные LLM endpoints не проверены в окружении сборки.
+
+- examples/ch02-01.py
+- examples/ch03-02.sh
+- examples/ch03-03.sh
+- examples/ch05-04.py
+- examples/ch06-05.py
+- examples/ch07-06.py
+- examples/ch09-07.py
+- examples/ch11-08.sh
+- examples/ch12-09.sh
+- examples/ch13-10.sh
+- examples/ch13-11.sh
+- examples/ch13-12.py
+- examples/ch14-13.py
+- examples/ch15-14.yaml
+- examples/ch16-15.py
+- examples/ch17-16.py
+- examples/ch18-17.py
+- examples/ch20-18.py
+- examples/ch21-19.sql
+- examples/ch22-20.py
+- examples/ch23-21.py
+- examples/ch24-22.py
+- examples/ch25-23.py
+- examples/ch26-24.py
+- examples/ch27-25.py
+- examples/ch28-26.py
+- examples/ch29-27.py
+- examples/ch30-28.py
+- examples/ch31-29.py
+- examples/ch32-30.py
+- examples/ch33-31.py
+- examples/ch34-32.py
+- examples/ch35-33.yaml
+- examples/ch36-34.py
+- examples/ch39-35.sh
+- examples/ch39-36.py
+- examples/ch39-37.sh
+- examples/ch39-38.sh

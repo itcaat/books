@@ -1,0 +1,7 @@
+[
+  {"id":"runbook-504","version":2,"active":true,"team":"ops","keywords":"504 gateway upstream таймаут прокси","text":"HTTP 504 означает, что шлюз не дождался upstream. Проверьте длительности спанов зависимостей и очереди. Корневая причина пока не подтверждена."},
+  {"id":"runbook-504","version":1,"active":false,"team":"ops","keywords":"504 gateway","text":"Устаревшая инструкция. Не использовать."},
+  {"id":"runbook-oom","version":1,"active":true,"team":"ops","keywords":"oom oomkilled память gpu cuda","text":"Проверьте статус OOMKilled и лимит RAM контейнера; отдельно смотрите ошибки выделения VRAM. Не путайте эти два класса отказов."},
+  {"id":"runbook-dbpool","version":1,"active":true,"team":"ops","keywords":"pool postgres соединения база","text":"Проверьте занятые и свободные соединения, ожидание пула и длительность транзакций."},
+  {"id":"restricted","version":1,"active":true,"team":"other","keywords":"504 gateway confidential","text":"Синтетический закрытый документ; не возвращать пользователю ops."}
+]

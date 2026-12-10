@@ -1,0 +1,19 @@
+containers:
+  - name: inference
+    image: registry.example/verified-runtime:VERSION
+    ports:
+      - containerPort: 8000
+    resources:
+      requests:
+        cpu: "4"
+        memory: 12Gi
+      limits:
+        memory: 16Gi
+        nvidia.com/gpu: 1
+    startupProbe:
+      httpGet: {path: /health, port: 8000}
+      periodSeconds: 10
+      failureThreshold: 60
+    readinessProbe:
+      httpGet: {path: /health, port: 8000}
+      periodSeconds: 5
